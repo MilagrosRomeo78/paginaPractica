@@ -4,9 +4,10 @@
   --color-main: #4db7d8;
   --font-main: "Poppins";
   --font-sec: "Nunito";
-  --color-text: #f0f8ff;
-  --color-sec: #ffe4c4;
-  --color-ter: #3b3838a4;
+  --color-text: #fff0ce;
+  --color-sec: #ebcb90;
+  --color-ter: #eeeeee;
+  --color-cuar: #2b1c02;
 }
 /*============= reset =============*/
 * {
@@ -16,17 +17,18 @@
 body {
   font-family: var(--font-sec);
 }
-
+/*============= SECTION HEADER =============*/
 header {
   position: fixed;
   width: 100%;
   display: flex;
   justify-content: space-around;
   padding: 1.5rem 0;
+  background-color: var(--color-sec);
 }
 
 img {
-  width: 90px;
+  width: 80px;
   height: 80px;
 }
 .links-header {
@@ -34,6 +36,11 @@ img {
   justify-content: space-between;
   align-items: center;
   width: 50%;
+}
+
+.links-header a {
+  text-decoration: none;
+  color: var(--color-cuar);
 }
 nav {
   width: 80%;
@@ -50,7 +57,7 @@ li {
 .button-main {
   text-transform: uppercase;
   background-color: var(--color-main);
-  color: var(--color-text);
+  color: var(--color-ter);
   border: none;
   padding: 8px;
 }
@@ -91,10 +98,7 @@ li {
   font-size: 2rem;
   color: var(--color-text);
 }
-.links-header a {
-  text-decoration: none;
-  color: var(--color-text);
-}
+
 /*============= SECTION EXPERIENCE =============*/
 .experience {
   background-color: var(--color-ter);
@@ -137,6 +141,8 @@ li {
 }
 .experience-info p {
   text-transform: capitalize;
+  color: var(--color-cuar);
+  font-weight:600;
 }
 .experience-cards {
   max-width: 1020px;
@@ -151,6 +157,8 @@ li {
   display: flex;
   flex-direction: column;
   gap: 10px;
+  color: var(--color-cuar);
+  font-weight:600;
 }
 .experience-card h3 {
   font-family: var(--font-main);
@@ -164,7 +172,7 @@ li {
 /*============= SECTION DESTINY =============*/
 .destiny {
   background-color: var(--color-sec);
-  color: var(--color-ter);
+  color: var(--color-cuar);
 }
 .contenedor-destiny {
   display: flex;
@@ -185,5 +193,23 @@ li {
 }
 .destiny-cards {
   display: flex;
-  gap: 25px;
-}
+  gap: 80px;
+  }
+  .destiny-card{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+  }
+  .destiny-card-text{
+    display: flex;
+    flex-direction: column;
+    max-width: 60px;
+  }
+  .material-symbols-outlined{
+    color: var(--color-main);
+  }
+  .destiny-card-text h3{
+    color: var(--color-main);
+  }
+
